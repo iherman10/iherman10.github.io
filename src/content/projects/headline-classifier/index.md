@@ -3,7 +3,7 @@ title: "Beyond Words: Stylistic Signals in News Headline Source Classification"
 summary: Classifying headlines as Fox News or NBC News from text alone, where punctuation, capitalization and length carry as much signal as vocabulary.
 date: 2026-05-06
 tags: [python, machine learning, nlp, classification]
-thumbnail: ./top_features.png
+thumbnail: ./thumbnail.png
 authors: [Isaac Herman, Katie Steele]
 links:
   - label: Code

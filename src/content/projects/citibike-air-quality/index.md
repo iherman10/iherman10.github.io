@@ -3,7 +3,7 @@ title: Does Moderate Air Pollution Keep New Yorkers Off Citi Bikes?
 summary: A matched observational study of more than a decade of Citi Bike trips, comparing days with Moderate PM2.5 to similar days with Good air.
 date: 2026-12-17
 tags: [r, causal inference, matching, observational study]
-thumbnail: ./ridership-over-time.png
+thumbnail: ./thumbnail.png
 links:
   - label: Code
     url: https://github.com/iherman10/citibike-air-quality
