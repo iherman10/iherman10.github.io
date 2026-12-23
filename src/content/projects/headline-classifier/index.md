@@ -7,9 +7,9 @@ thumbnail: ./thumbnail.png
 authors: [Isaac Herman, Katie Steele]
 links:
   - label: Code
-    url: https://github.com/iherman10/cis-5190-news-classifier
+    url: https://github.com/iherman10/headline-classifier
   - label: Paper
-    url: https://github.com/iherman10/cis-5190-news-classifier/blob/portfolio-charts/paper/main.pdf
+    url: https://github.com/iherman10/headline-classifier/blob/main/paper/main.pdf
 ---
 
 ## TL;DR
