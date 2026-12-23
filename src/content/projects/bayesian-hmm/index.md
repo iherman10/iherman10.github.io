@@ -3,7 +3,7 @@ title: Bayesian Hidden Markov Models to Infer Latent Pitcher States
 summary: A Bayesian hidden Markov model, fit with a hand-written Gibbs sampler, that infers when Gerrit Cole is pitching in a latent "Hot" state from his fastball velocity alone.
 date: 2026-04-28
 tags: [r, bayesian statistics, mcmc, hidden markov models, sports analytics]
-thumbnail: ./velocity_and_hot_probability_three_games.png
+thumbnail: ./thumbnail.png
 authors: [Isaac Herman, Garrett Lee, Trey Elder, Injun Lyo]
 links:
   - label: Code
@@ -112,9 +112,9 @@ Autocorrelation functions show that autocorrelation across all parameters decays
 
 The two states are clearly separated and both are highly persistent; the Hot state is especially sticky, with a 96% chance of staying from one pitch to the next.
 
-The plot below pairs observed fastball velocity (top row) with the posterior $P(\text{Hot})$ for each pitch (bottom row), one column per game. The three games are chosen to span the within-game $\text{sd}(P(\text{Hot}))$ distribution, from starts where the model is entirely confident to starts where it is actively switching states. Reading each column vertically is the central diagnostic: a pitch near $\hat\mu_{\text{Hot}}$ should line up with a point near 1 directly below it, and a pitch near $\hat\mu_{\text{Baseline}}$ with a point near 0.
+The plot below pairs observed fastball velocity (top row) with the posterior $P(\text{Hot})$ for each pitch (bottom row), one column per game. The three games are chosen to span the within-game $\text{sd}(P(\text{Hot}))$ distribution and are shown in chronological order, which here also runs from a start where the model is actively switching states to one where it is almost entirely confident. Reading each column vertically is the central diagnostic: a pitch near $\hat\mu_{\text{Hot}}$ should line up with a point near 1 directly below it, and a pitch near $\hat\mu_{\text{Baseline}}$ with a point near 0.
 
-![Velocity (top) and posterior probability of the Hot state (bottom) for each four-seam fastball in three 2024 starts. In game 9, velocity stays mostly near or above the Hot mean and P(Hot) climbs to about 1 within six pitches and stays there. In game 6, P(Hot) is near 1 for the first 20 pitches, then drops below 0.5 as velocity falls toward 93–95 mph. In game 2, P(Hot) is near 1 through pitch 13, then collapses to near 0 as velocity falls to 92–95 mph for the rest of the outing.](./velocity_and_hot_probability_three_games.png)
+![Velocity (top) and posterior probability of the Hot state (bottom) for each four-seam fastball in three 2024 starts. In game 2, P(Hot) is near 1 through pitch 13, then collapses to near 0 as velocity falls to 92–95 mph for the rest of the outing. In game 6, P(Hot) is near 1 for the first 20 pitches, then drops below 0.5 as velocity falls toward 93–95 mph. In game 9, velocity stays mostly near or above the Hot mean and P(Hot) climbs to about 1 within six pitches and stays there.](./velocity_and_hot_probability_three_games.png)
 
 *Velocity and posterior P(Hot) for three 2024 starts*
 
