@@ -1,6 +1,6 @@
 ---
 title: Bayesian Hidden Markov Models to Infer Latent Pitcher States
-summary: A Bayesian hidden Markov model, fit with a hand-written Gibbs sampler, that infers when Gerrit Cole is pitching in a latent "Hot" state from his fastball velocity alone.
+summary: A Bayesian hidden Markov model, fit with a Gibbs sampler, that infers when Gerrit Cole is pitching in a latent "Hot" state from his fastball velocity alone.
 date: 2026-04-28
 tags: [r, bayesian statistics, mcmc, hidden markov models, sports analytics]
 thumbnail: ./thumbnail.png
