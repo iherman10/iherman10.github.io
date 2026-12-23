@@ -3,7 +3,7 @@ title: Air Quality Geo Experiments
 summary: Borrowing a marketing geo-experiment method to test whether AQI spikes cause more respiratory ER visits in NYC.
 date: 2025-06-10
 tags: [python, causal inference, time series, geospatial]
-thumbnail: ./tbr-aqi.png
+thumbnail: ./thumbnail.png
 links:
   - label: Code
     url: https://github.com/iherman10/aqi-geo-experiments
