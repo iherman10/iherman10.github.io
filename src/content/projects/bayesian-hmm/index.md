@@ -7,9 +7,9 @@ thumbnail: ./thumbnail.png
 authors: [Isaac Herman, Garrett Lee, Trey Elder, Injun Lyo]
 links:
   - label: Code
-    url: https://github.com/iherman10/stat-5440-hidden-markov-models
+    url: https://github.com/iherman10/hidden-markov-models
   - label: Paper
-    url: https://github.com/iherman10/stat-5440-hidden-markov-models/blob/main/analysis.pdf
+    url: https://github.com/iherman10/hidden-markov-models/blob/main/analysis.pdf
 ---
 
 ## TL;DR
